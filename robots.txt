@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mechaxplotation.github.io/sitemap.xml
